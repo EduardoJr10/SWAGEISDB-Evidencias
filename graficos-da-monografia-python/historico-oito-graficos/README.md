@@ -1,3 +1,5 @@
+> **Arquivo de uma versão anterior.** Para os 15 gráficos da versão actual e o respectivo código, consultar [a pasta principal](../README.md).
+
 # Gráficos Python do Capítulo IV
 
 Código Python e oito gráficos da monografia sobre o Sistema de Gestão de Estágios do Instituto Superior Dom Bosco. Este material é referido no Apêndice F; as imagens permanecem no corpo do trabalho.

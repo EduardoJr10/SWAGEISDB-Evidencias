@@ -1,14 +1,14 @@
-# SGSDB evidências
+# SWAGEISDB Evidências
 
 Material complementar da monografia de 2026 sobre o Sistema de Gestão de Estágios do Instituto Superior Dom Bosco.
 
-O repositório reúne os dez modelos UML, os códigos PlantUML e as imagens em SVG e PNG, o arquivo completo das 33 capturas dos testes funcionais e os oito gráficos do Capítulo IV, com o respectivo código Python. O trabalho remete para este material nos apêndices dedicados aos diagramas, às evidências dos testes e aos gráficos.
+O repositório reúne os dez modelos UML, os códigos PlantUML e as imagens em SVG e PNG, o arquivo completo das 33 capturas dos testes funcionais e os 14 gráficos do Capítulo IV e a Figura D1 do Apêndice D, com os respectivos dados agregados e código Python. O trabalho remete para este material nos apêndices dedicados aos diagramas, às evidências dos testes e aos gráficos.
 
 - [Consultar as evidências dos testes e a correspondência com as figuras do trabalho](evidencias-testes-funcionais/).
 - [Abrir as 33 capturas originais](evidencias-testes-funcionais/capturas-de-ecra/).
 - [Consultar o manifesto e os hashes dos ficheiros](evidencias-testes-funcionais/manifesto.csv).
 
-- [Consultar os gráficos, o código Python e as instruções de reprodução](graficos-capitulo-iv-python/).
+- [Consultar os gráficos, o código Python e as instruções de reprodução](graficos-da-monografia-python/).
 
 ## Consultar os diagramas
 
@@ -34,8 +34,9 @@ O repositório reúne os dez modelos UML, os códigos PlantUML e as imagens em S
 | [diagramas-uml-imagens-png](diagramas-uml-imagens-png/) | Imagens dos dez diagramas, em formato PNG. |
 | [evidencias-testes-funcionais](evidencias-testes-funcionais/) | Índice, correspondência com a monografia e manifesto das evidências dos testes funcionais. |
 | [evidencias-testes-funcionais/capturas-de-ecra](evidencias-testes-funcionais/capturas-de-ecra/) | As 33 capturas de ecrã originais dos testes funcionais, em PNG. |
-| [graficos-capitulo-iv-python](graficos-capitulo-iv-python/) | Código Python, dependências e instruções para reproduzir os gráficos do Capítulo IV. |
-| [graficos-capitulo-iv-python/imagens-png](graficos-capitulo-iv-python/imagens-png/) | Os oito gráficos do Capítulo IV, exportados em PNG a 300 ppp. |
+| [graficos-da-monografia-python](graficos-da-monografia-python/) | Código Python, dados agregados e instruções para reproduzir os 15 gráficos da monografia. |
+| [graficos-da-monografia-python/imagens-originais-da-monografia](graficos-da-monografia-python/imagens-originais-da-monografia/) | Os 15 gráficos originais extraídos do Word, com manifesto de integridade. |
+| [graficos-da-monografia-python/imagens-geradas-python](graficos-da-monografia-python/imagens-geradas-python/) | Os 15 gráficos reproduzidos pelo código Python, em PNG a 300 ppp. |
 
 Os três ficheiros com o mesmo nome representam o mesmo diagrama. Para consultar o código, abrir a ligação PlantUML; para ver a imagem, abrir SVG ou PNG.
 
@@ -50,6 +51,8 @@ java -jar plantuml.jar -tpng -o ../diagramas-uml-imagens-png diagramas-uml-fonte
 
 Os diagramas descrevem os fluxos e entidades principais do protótipo. As capturas apresentam os cenários de demonstração documentados na monografia.
 
-As pastas anteriormente chamadas `uml`, `svg`, `png`, `evidencias-testes` e `graficos-python` receberam os nomes descritivos apresentados acima. As subpastas `capturas` e `figs` passaram a chamar-se `capturas-de-ecra` e `imagens-png`, respectivamente. As ligações e instruções deste repositório acompanham os novos nomes; as imagens e os códigos PlantUML conservam o conteúdo original.
+As pastas anteriormente chamadas `uml`, `svg`, `png`, `evidencias-testes` e `graficos-python` receberam os nomes descritivos apresentados acima. A pasta dos gráficos actuais distingue as imagens originais, as imagens geradas por Python e o conjunto histórico de oito gráficos. A subpasta das capturas chama-se `capturas-de-ecra`. As ligações e instruções deste repositório acompanham os novos nomes; as imagens e os códigos PlantUML conservam o conteúdo original.
 
 As referências aos caminhos antigos podem ser consultadas na [versão anterior à reorganização](https://github.com/EduardoJr10/SWAGEISDB-Evidencias/tree/b65346b8d5ff23e7e21ca0235301042af46b04e9).
+
+O Apêndice E da versão 35 utiliza C29, C37 e C44 como Figuras E1, E2 e E3. O índice e o manifesto das capturas acompanham essa correspondência. Os códigos publicados neste repositório são os dez ficheiros PlantUML dos modelos UML e o código Python dos gráficos estatísticos.

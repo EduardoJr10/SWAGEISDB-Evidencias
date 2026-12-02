@@ -1,0 +1,399 @@
+{
+  "source_document": "Monografia-FINAL-2026-Versao-35-Apendice-E-Corrigido.docx",
+  "source_sha256": "7f8ad26a1561dcda3d8858caa9fdefdefe91fada160e3d74a9f045772775d138",
+  "scope": "14 gráficos do Capítulo IV (Figuras 2 a 15) e Figura D1 do Apêndice D. Não inclui mapa, código QR ou capturas de ecrã.",
+  "provenance": "Valores agregados transcritos dos gráficos, tabelas e texto da monografia e conferidos visualmente. Não contém respostas individuais.",
+  "graphs": [
+    {
+      "figure": "02",
+      "caption": "Figura 2 - Distribuição dos estudantes por curso",
+      "target": "media/image3.png",
+      "original": "figura-02.png",
+      "sha256": "ae53f93553ee6515ac521156e951a7df507a91c30eb2137e08fbf6694ac34389",
+      "file": "figura-02-distribuicao-por-curso.png",
+      "kind": "horizontal_count",
+      "labels": [
+        "Programação Informática",
+        "Electricidade Industrial",
+        "Administração de Sistemas",
+        "Contabilidade e Gestão",
+        "Mecânica Industrial",
+        "Administração e Gestão"
+      ],
+      "values": [
+        10,
+        7,
+        7,
+        6,
+        6,
+        5
+      ],
+      "base": 41
+    },
+    {
+      "figure": "03",
+      "caption": "Figura 3 - Situação dos estudantes face ao estágio curricular",
+      "target": "media/image4.png",
+      "original": "figura-03.png",
+      "sha256": "086c025bd82f55373ea7aae40af55a19bcb87275b4d0af333f3d4f393cc596b0",
+      "file": "figura-03-situacao-face-ao-estagio.png",
+      "kind": "horizontal_count",
+      "labels": [
+        "Já concluiu",
+        "Está a realizar",
+        "Ainda não iniciou"
+      ],
+      "values": [
+        23,
+        15,
+        3
+      ],
+      "base": 41
+    },
+    {
+      "figure": "04",
+      "caption": "Figura 4 - Disponibilização de documentos relacionados com o estágio na plataforma (n = 41)",
+      "target": "media/image5.png",
+      "original": "figura-04.png",
+      "sha256": "db24682610d86362876b46360e629ddf6053f2bda93ece5b89fe688fe8b100af",
+      "file": "figura-04-disponibilizacao-de-documentos.png",
+      "kind": "horizontal_percent",
+      "labels": [
+        "Sim",
+        "Não tenho opinião formada",
+        "Não"
+      ],
+      "values": [
+        35,
+        5,
+        1
+      ],
+      "base": 41
+    },
+    {
+      "figure": "05",
+      "caption": "Figura 5 - Forma de acesso preferida aos documentos (n = 41)",
+      "target": "media/image6.png",
+      "original": "figura-05.png",
+      "sha256": "cb47c32e4c480d2c54d551a5f92aea4e8bb6c90e01ec5f864892fed1b36e7139",
+      "file": "figura-05-forma-de-acesso-aos-documentos.png",
+      "kind": "horizontal_percent",
+      "labels": [
+        "Consulta e descarregamento",
+        "Não tenho preferência",
+        "Consultar na plataforma",
+        "Descarregar para o dispositivo"
+      ],
+      "values": [
+        24,
+        10,
+        6,
+        1
+      ],
+      "base": 41
+    },
+    {
+      "figure": "06",
+      "caption": "Figura 6 - Meios através dos quais os estudantes obtiveram informações para iniciar o estágio",
+      "target": "media/image7.png",
+      "original": "figura-06.png",
+      "sha256": "f3533e64f01e220929a7f9bc386a5514ec901938bcd88a11bfe0fe10bdb46e34",
+      "file": "figura-06-informacao-para-iniciar-o-estagio.png",
+      "kind": "horizontal_percent",
+      "labels": [
+        "Presencialmente no ISDB",
+        "WhatsApp ou outra aplicação de mensagens",
+        "Através de colegas",
+        "Outro (ainda não iniciou o processo)"
+      ],
+      "values": [
+        26,
+        11,
+        4,
+        1
+      ],
+      "base": 41,
+      "multiple_response": true,
+      "note": "Resposta múltipla: 42 menções de 41 respondentes; as percentagens usam a base 41."
+    },
+    {
+      "figure": "07",
+      "caption": "Figura 7 - Percepção do estado do pedido de carta (n = 32)",
+      "target": "media/image8.png",
+      "original": "figura-07.png",
+      "sha256": "8dee3da86d6a8eeb3af8f9dae6dc5b3c13370fcf466c6cabfe57875828f72125",
+      "file": "figura-07-estado-do-pedido-de-carta.png",
+      "kind": "vertical_percent",
+      "labels": [
+        "Sempre",
+        "Na maioria das vezes",
+        "Algumas vezes",
+        "Raramente",
+        "Nunca"
+      ],
+      "values": [
+        0,
+        2,
+        13,
+        12,
+        5
+      ],
+      "base": 32,
+      "include_count": false,
+      "highlights": [
+        3,
+        4
+      ],
+      "axis_label": "% dos requerentes (n = 32)"
+    },
+    {
+      "figure": "08",
+      "caption": "Figura 8 - Forma como os estudantes souberam que a carta estava pronta (n = 32)",
+      "target": "media/image9.png",
+      "original": "figura-08.png",
+      "sha256": "652b8901a2038154fda8469fd49fc695aa6c20983dbd548d55e79abea2dd6766",
+      "file": "figura-08-como-souberam-que-a-carta-estava-pronta.png",
+      "kind": "horizontal_percent",
+      "labels": [
+        "Perguntei presencialmente",
+        "Fui informado pela divisão",
+        "Fui informado por um colega",
+        "Enviei mensagem para perguntar",
+        "Outro"
+      ],
+      "values": [
+        12,
+        12,
+        4,
+        3,
+        1
+      ],
+      "base": 32
+    },
+    {
+      "figure": "09",
+      "caption": "Figura 9 - Contactos ou deslocações para saber se a carta estava pronta (n = 32)",
+      "target": "media/image10.png",
+      "original": "figura-09.png",
+      "sha256": "3ff4e7049b13677c565c19736a0956d4a592d264642458c8bd03f8241e56af95",
+      "file": "figura-09-contactos-ou-deslocacoes-pela-carta.png",
+      "kind": "vertical_percent",
+      "labels": [
+        "Não",
+        "Uma vez",
+        "Duas vezes",
+        "Três ou mais vezes"
+      ],
+      "values": [
+        6,
+        13,
+        6,
+        7
+      ],
+      "base": 32,
+      "note": "A pergunta reúne contactos e deslocações; não permite isolar deslocações físicas."
+    },
+    {
+      "figure": "10",
+      "caption": "Figura 10 - Acompanhamentos de supervisão recebidos",
+      "target": "media/image11.png",
+      "original": "figura-10.png",
+      "sha256": "f91e7007a7e2c5fccc62d47ddc886816fea38f0d68f9abe5303e882993d87366",
+      "file": "figura-10-acompanhamentos-recebidos.png",
+      "kind": "vertical_count",
+      "labels": [
+        "Nenhum",
+        "Um",
+        "Dois",
+        "Três ou mais",
+        "Não se aplica"
+      ],
+      "values": [
+        1,
+        13,
+        21,
+        4,
+        2
+      ],
+      "base": 41
+    },
+    {
+      "figure": "11",
+      "caption": "Figura 11 - Forma como os estudantes recebem informação sobre a supervisão (n = 41)",
+      "target": "media/image12.png",
+      "original": "figura-11.png",
+      "sha256": "cb6a3c94878c4c8eb8b012b65c71b48b6eaa62edda74b1f48ec7f01a0262b7f8",
+      "file": "figura-11-informacao-sobre-a-supervisao.png",
+      "kind": "horizontal_percent",
+      "labels": [
+        "Do supervisor directamente",
+        "WhatsApp ou outra aplicação",
+        "Do ISDB",
+        "De colegas"
+      ],
+      "values": [
+        26,
+        12,
+        2,
+        1
+      ],
+      "base": 41
+    },
+    {
+      "figure": "12",
+      "caption": "Figura 12 - Facilidade em saber quando ocorre a supervisão (n = 41)",
+      "target": "media/image13.png",
+      "original": "figura-12.png",
+      "sha256": "14cd7b9e261b067318a6fbf98409e7c08f1ffae40a29d068653dfa93093c810f",
+      "file": "figura-12-facilidade-em-saber-a-data-de-supervisao.png",
+      "kind": "vertical_percent",
+      "labels": [
+        "Muito fácil",
+        "Fácil",
+        "Nem fácil nem difícil",
+        "Difícil",
+        "Muito difícil"
+      ],
+      "values": [
+        1,
+        6,
+        20,
+        13,
+        1
+      ],
+      "base": 41,
+      "colors": [
+        "#2F6690",
+        "#75A5C2",
+        "#BEBEBE",
+        "#D58575",
+        "#B4452F"
+      ]
+    },
+    {
+      "figure": "13",
+      "caption": "Figura 13 - Frequência da orientação recebida depois da supervisão",
+      "target": "media/image14.png",
+      "original": "figura-13.png",
+      "sha256": "2cc6413c80d1d30c462a7ef59eb1df8688b23fb3c45acc24dbccd09cb4f85712",
+      "file": "figura-13-frequencia-da-orientacao.png",
+      "kind": "vertical_count",
+      "labels": [
+        "Sempre",
+        "Frequentemente",
+        "Algumas vezes",
+        "Raramente",
+        "Nunca",
+        "Ainda não supervisionado"
+      ],
+      "values": [
+        3,
+        7,
+        14,
+        10,
+        5,
+        2
+      ],
+      "base": 41,
+      "highlights": [
+        3,
+        4
+      ],
+      "display_labels": [
+        "Sempre",
+        "Frequente-\nmente",
+        "Algumas\nvezes",
+        "Raramente",
+        "Nunca",
+        "Ainda não\nsupervis."
+      ]
+    },
+    {
+      "figure": "14",
+      "caption": "Figura 14 - Principais dificuldades no processo de supervisão",
+      "target": "media/image15.png",
+      "original": "figura-14.png",
+      "sha256": "835e753c909950d59dbcaf22216b4f786675779e3ced8d706d1dd2b7c7f2a3c5",
+      "file": "figura-14-dificuldades-na-supervisao.png",
+      "kind": "horizontal_count",
+      "labels": [
+        "Disponibilidade e tempo do supervisor",
+        "Marcação e coordenação das datas",
+        "Acompanhamento, orientação e feedback",
+        "Indisponibilidade do tutor da empresa",
+        "Nervosismo do estudante",
+        "Nenhuma dificuldade referida"
+      ],
+      "values": [
+        5,
+        5,
+        4,
+        1,
+        1,
+        7
+      ],
+      "base": 23,
+      "axis_label": "n.º de respostas",
+      "note": "Categorias das 23 respostas abertas apresentadas na monografia."
+    },
+    {
+      "figure": "15",
+      "caption": "Figura 15 - Importância média atribuída às funcionalidades (escala 1 a 5)",
+      "target": "media/image16.png",
+      "original": "figura-15.png",
+      "sha256": "a3d8a6497b4380c6dbad80d8a24fc65dd8b0a413b593e6ccd888dfcf137aa711",
+      "file": "figura-15-importancia-das-funcionalidades.png",
+      "kind": "horizontal_mean",
+      "labels": [
+        "Consultar datas de supervisão",
+        "Fazer pedido de carta pelo sistema",
+        "Notificação de carta pronta",
+        "Consultar o supervisor atribuído",
+        "Consultar o estado do pedido",
+        "Notificações de supervisão",
+        "Histórico das supervisões",
+        "Histórico dos pedidos"
+      ],
+      "values": [
+        4.49,
+        4.41,
+        4.35,
+        4.34,
+        4.27,
+        4.15,
+        3.95,
+        3.78
+      ],
+      "base": 41,
+      "axis_label": "média (escala 1 a 5)"
+    },
+    {
+      "figure": "D1",
+      "caption": "Figura D 1 - Documentos que os estudantes gostariam de encontrar na plataforma (n = 41)",
+      "target": "media/image20.png",
+      "original": "figura-D1.png",
+      "sha256": "6a94e91a23192563b959bfcdcd2d9cfeb92fa59f3d926d0ab5d9fae23585798e",
+      "file": "figura-D1-documentos-pretendidos.png",
+      "kind": "horizontal_percent",
+      "labels": [
+        "Regulamento de Estágios do ISDB",
+        "Ficha de presenças ou folha de ponto",
+        "Seguros",
+        "Declaração",
+        "Modelo de relatório de estágio",
+        "Memorando"
+      ],
+      "values": [
+        37,
+        33,
+        32,
+        32,
+        30,
+        30
+      ],
+      "base": 41,
+      "multiple_response": true,
+      "note": "Resposta múltipla; cada percentagem usa os 41 respondentes."
+    }
+  ]
+}
