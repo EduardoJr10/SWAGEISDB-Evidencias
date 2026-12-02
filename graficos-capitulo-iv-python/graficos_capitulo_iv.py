@@ -10,7 +10,7 @@ Execução:  python graficos_capitulo_iv.py
 Gera ficheiros PNG (300 dpi, largura 15,5 cm) prontos a inserir no documento.
 """
 from pathlib import Path
-Path("figs").mkdir(exist_ok=True)
+Path("imagens-png").mkdir(exist_ok=True)
 
 import matplotlib
 matplotlib.use("Agg")
@@ -81,30 +81,30 @@ cursos = ["Programação Informática", "Electricidade Industrial",
           "Administração de Sistemas", "Contabilidade e Gestão",
           "Mecânica Industrial", "Administração e Gestão"]
 n_cursos = [10, 7, 7, 6, 6, 5]
-barra_horizontal(cursos, n_cursos, "figs/fig_4_1_cursos.png", unidade="n.º de estudantes")
+barra_horizontal(cursos, n_cursos, "imagens-png/fig_4_1_cursos.png", unidade="n.º de estudantes")
  
 # ---------- Figura 2 - Situação face ao estágio (Tabela 2) -----------------
 sit = ["Já concluiu", "Está a realizar", "Ainda não iniciou"]
 n_sit = [23, 15, 3]
-barra_horizontal(sit, n_sit, "figs/fig_4_2_situacao.png", unidade="n.º de estudantes")
+barra_horizontal(sit, n_sit, "imagens-png/fig_4_2_situacao.png", unidade="n.º de estudantes")
  
 # ---------- Figura 3 - Percepção do estado do pedido de carta (Tabela 5) ---
 estado = ["Sempre", "Na maioria\ndas vezes", "Algumas\nvezes", "Raramente", "Nunca"]
 pct_estado = [0.0, 6.3, 40.6, 37.5, 15.6]   # % de 32 requerentes
-barra_vertical(estado, pct_estado, "figs/fig_4_3_estado_carta.png",
+barra_vertical(estado, pct_estado, "imagens-png/fig_4_3_estado_carta.png",
                unidade="% dos requerentes (n = 32)", realce_idx=[3, 4], dec=1)
  
 # ---------- Figura 4 - Acompanhamentos recebidos (Tabela 7, D12) -----------
 acomp = ["Nenhum", "Um", "Dois", "Três ou\nmais", "Não se\naplica"]
 n_acomp = [1, 13, 21, 4, 2]
-barra_vertical(acomp, n_acomp, "figs/fig_4_4_acompanhamentos.png",
+barra_vertical(acomp, n_acomp, "imagens-png/fig_4_4_acompanhamentos.png",
                unidade="n.º de estudantes")
  
 # ---------- Figura 5 - Orientação depois da supervisão (Tabela 8, D15) -----
 orient = ["Sempre", "Frequente-\nmente", "Algumas\nvezes", "Raramente",
           "Nunca", "Ainda não\nsupervis."]
 n_orient = [3, 7, 14, 10, 5, 2]
-barra_vertical(orient, n_orient, "figs/fig_4_5_orientacao.png",
+barra_vertical(orient, n_orient, "imagens-png/fig_4_5_orientacao.png",
                unidade="n.º de estudantes", realce_idx=[3, 4])
  
 # ---------- Figura 6 - Dificuldades na supervisão (Tabela 9) ---------------
@@ -115,7 +115,7 @@ dific = ["Disponibilidade e tempo do supervisor",
          "Nervosismo do estudante",
          "Nenhuma dificuldade referida"]
 n_dific = [5, 5, 4, 1, 1, 7]
-barra_horizontal(dific, n_dific, "figs/fig_4_6_dificuldades.png",
+barra_horizontal(dific, n_dific, "imagens-png/fig_4_6_dificuldades.png",
                  unidade="n.º de respostas")
  
 # ---------- Figura 7 - Importância das funcionalidades, médias (Tabela 10) -
@@ -128,7 +128,7 @@ func = ["Consultar datas de supervisão",
         "Histórico das supervisões",
         "Histórico dos pedidos"]
 medias = [4.49, 4.41, 4.35, 4.34, 4.27, 4.15, 3.95, 3.78]
-barra_horizontal(func, medias, "figs/fig_4_7_importancia.png",
+barra_horizontal(func, medias, "imagens-png/fig_4_7_importancia.png",
                  unidade="média (escala 1 a 5)", dec=2, xmax=5.0)
  
 # ---------- Figura 8 - Indicadores centrais do diagnóstico (Tabela 11) -----
@@ -141,10 +141,10 @@ ind = ["Solicitaram carta",
        "Dificuldade em saber a data de supervisão",
        "Orientações raramente ou nunca recebidas"]
 pct_ind = [78.0, 75.0, 53.1, 81.3, 43.9, 85.4, 34.1, 36.6]
-barra_horizontal(ind, pct_ind, "figs/fig_4_8_indicadores.png",
+barra_horizontal(ind, pct_ind, "imagens-png/fig_4_8_indicadores.png",
                  unidade="%", dec=1, xmax=100)
  
 print("Figuras geradas:")
 import os
-for f in sorted(os.listdir("figs")):
-    print("  figs/" + f)
+for f in sorted(os.listdir("imagens-png")):
+    print("  imagens-png/" + f)
