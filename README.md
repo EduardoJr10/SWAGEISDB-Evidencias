@@ -52,4 +52,4 @@ Os diagramas descrevem os fluxos e entidades principais do protótipo. As captur
 
 As pastas anteriormente chamadas `uml`, `svg`, `png`, `evidencias-testes` e `graficos-python` receberam os nomes descritivos apresentados acima. As subpastas `capturas` e `figs` passaram a chamar-se `capturas-de-ecra` e `imagens-png`, respectivamente. As ligações e instruções deste repositório acompanham os novos nomes; as imagens e os códigos PlantUML conservam o conteúdo original.
 
-As referências aos caminhos antigos podem ser consultadas na [versão anterior à reorganização](https://github.com/EduardoJr10/SGSDB-evidencias/tree/b65346b8d5ff23e7e21ca0235301042af46b04e9).
+As referências aos caminhos antigos podem ser consultadas na [versão anterior à reorganização](https://github.com/EduardoJr10/SWAGEISDB-Evidencias/tree/b65346b8d5ff23e7e21ca0235301042af46b04e9).

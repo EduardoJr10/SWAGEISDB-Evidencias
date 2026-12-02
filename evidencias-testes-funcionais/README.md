@@ -6,7 +6,7 @@ O ficheiro Word reorganizado conserva 14 capturas representativas e remete para 
 
 ## Consulta do arquivo
 
-Este arquivo está publicado no repositório público [SGSDB-evidencias](https://github.com/EduardoJr10/SGSDB-evidencias), na pasta `evidencias-testes-funcionais/`.
+Este arquivo está publicado no repositório público [SWAGEISDB-Evidencias](https://github.com/EduardoJr10/SWAGEISDB-Evidencias), na pasta `evidencias-testes-funcionais/`.
 
 - [Abrir as 33 capturas PNG](capturas-de-ecra/).
 - [Consultar o manifesto dos ficheiros](manifesto.csv).
